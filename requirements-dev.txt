@@ -1,0 +1,2 @@
+# For redrawing the poster only; the Node entry has no dependencies.
+Pillow==10.2.0
